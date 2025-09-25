@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello, I'm Noah
+<a href="https://www.linkedin.com/in/noah-nelson-0a7718301/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-<!--
-**noahnelson-tech/noahnelson-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Strong analytical and problem-solving abilities, with a passion for safeguarding digital environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Objective
+
+Recent Cybersecurity graduate seeking an entry-level IT or Cybersecurity position to apply academic knowledge, grow technical expertise, and contribute to organizational security.
+
+## Skills
+
+| Skill                                         | Associated Project         |
+|-----------------------------------------------|----------------------------|
+
+## Certifications
+CompTIA Security+ (IN PROGRESS)
+
+## Projects
